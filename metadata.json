@@ -1,0 +1,6 @@
+{
+  "name": "Iconic Fitness World",
+  "description": "High-energy strength, CrossFit, HIIT, yoga, and personal training gym on Bagnan Amta Road, Udang, Howrah. Open 5 AM to 10 PM daily.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
